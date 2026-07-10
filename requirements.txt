@@ -1,0 +1,9 @@
+streamlit
+joblib
+pandas
+scikit-learn
+pyserial
+numpy
+firebase-admin
+plotly
+Pillow
